@@ -1,47 +1,48 @@
-# BasicCalculatorFX
+# Basic Calculator FX
 
-This project is a basic calculator application developed using Java and JavaFX[cite: 2].
+A JavaFX desktop calculator that combines standard arithmetic with local user registration, login, and calculation-history tracking. The project explores graphical user interfaces, object-oriented application structure, and file I/O.
 
-The calculator allows users to perform standard arithmetic operations such as addition, subtraction, multiplication, and division[cite: 3]. In addition to its core functionality, the application includes a user authentication system (registration and login), and a calculation history feature that records operations into a text file on the local drive[cite: 4]. The interface is built using JavaFX layout controls such as GridPane, VBox, Label, and Button elements[cite: 5].
+**Stack:** Java, JavaFX, FXML, Scene Builder, Maven
 
-## Key Features
+## Features
 
-* **Basic Functionality:**
-    * Calculator supports arithmetic operations (+, −, ×, ÷)
-    * GUI-based user interaction with buttons and a display label
-* **Authentication:**
-    * Users can register with a username and password 
-    * Secure login/logout system
-    * Passwords are hashed before saving
-* **File Processing:**
-    * User-specific calculation history is saved to a `.txt` file
-    * History file updates automatically after each calculation
-    * Users can view their past calculations in a display area or separate tab
-* **Additional Feature: History Tracking:**
-    * Real-time display of user's calculation history
-    * Automatically clears or resets on logout 
+- Addition, subtraction, multiplication, and division using a graphical interface.
+- Local user registration, login, and logout.
+- User-specific calculation history recorded in text files.
+- Calculation history display and state reset on logout.
 
-## Technologies Used
-
-* **Programming Language:** Java
-* **GUI Framework:** JavaFX
-* **File I/O:** `BufferedWriter`, `FileReader` for handling `.txt` files
-* **Project Management:** Maven (`pom.xml` included)
-
-## Installation & References
-
-1.  GitHub project link: (Link not provided in source. Please insert your GitHub repository link here.)
-2.  `UserHistory.java` Class contributions by:
-    * [Mnour3593](https://linktr.ee/Mnour3593) 
-    * [Claude.ai](https://claude.ai/new) 
-3.  `Main Application.java` Class contributions by: [Gemini](https://gemini.google.com/app?hl=tr)
-4.  `CalculatorController.java` Class contributions by: Me and [Claude.ai](https://claude.ai/new) 
-5.  `Calculator-view.fxml` code contributions by: [YouTube (https://youtu.be/n43ksPiJ0mg?si=sxY1Xi_np5ZzSbk6)](https://youtu.be/n43ksPiJ0mg?si=sxY1Xi_np5ZzSbk6) and Scene Builder
-6.  `login-view.fxml` code contributions by: Scene Builder 
+Registration and login are academic demonstration features, not a production authentication system.
 
 ## Screenshots
 
-* Login screen
-<img src="images/login.png" width="350">
-* Main view
-<img src="images/main.png" width="350">
+| Login | Calculator |
+|---|---|
+| <img src="images/login.png" width="300" alt="Login screen"> | <img src="images/main.png" width="300" alt="Calculator main view"> |
+
+## Run locally
+
+Prerequisites: JDK 23 (as configured in `pom.xml`) and Maven.
+
+```bash
+git clone https://github.com/nilayperktas/BasicCalculatorFX.git
+cd BasicCalculatorFX
+mvn javafx:run
+```
+
+The Maven configuration uses JavaFX 17.0.6. If you use an IDE, import the repository as a Maven project.
+
+## Repository structure
+
+- `src/` — Java source and application resources.
+- `pom.xml` — Maven dependencies and build configuration.
+- `images/` — Application screenshots.
+
+## Acknowledgments
+
+The original project credits are retained:
+
+- `UserHistory.java`: [Mnour3593](https://linktr.ee/Mnour3593) and [Claude](https://claude.ai/new).
+- `MainApplication.java`: [Gemini](https://gemini.google.com/app?hl=tr).
+- `CalculatorController.java`: Nilay Nida Perktaş and [Claude](https://claude.ai/new).
+- `Calculator-view.fxml`: [YouTube tutorial](https://youtu.be/n43ksPiJ0mg?si=sxY1Xi_np5ZzSbk6) and Scene Builder.
+- `login-view.fxml`: Scene Builder.
